@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/ORG/simple-manifests.git
+    repoURL: https://github.com/mahi3297/Manifests-repo.git
     targetRevision: main
     path: apps/myapp/prod
   destination:
