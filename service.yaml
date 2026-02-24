@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: myapp
+  namespace: myapp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: myapp
+  template:
+    metadata:
+      labels:
+        app: myapp
+    spec:
+      containers:
+      - name: myapp
+        image: index.docker.io/YOUR_DOCKERHUB_USER/simple-app:0.0.0  # Jenkins will replace the tag
+        ports:
+        - containerPort: 8080
